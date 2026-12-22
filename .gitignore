@@ -8,3 +8,5 @@ wheels/
 
 # Virtual environments
 .venv
+# Data (klagle n'autorise pas la redistribution de données)
+data/
